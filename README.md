@@ -1,5 +1,4 @@
 # VLSI Internship – Task 01
-
 ## Project Overview
 This project focuses on the fundamentals of VLSI design flow, digital logic implementation and functional verification as part of the Maincrafts Technology Internship Program.
 
